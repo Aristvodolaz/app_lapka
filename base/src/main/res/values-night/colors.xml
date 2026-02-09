@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="gray_900">#F6F7F8</color>
+    <color name="gray_800">#E2E4E9</color>
+    <color name="gray_700">#B3B8C7</color>
+    <color name="gray_700_40">#67B3B8C7</color>
+    <color name="gray_600">#9398AE</color>
+    <color name="gray_600_40">#659398AE</color>
+    <color name="gray_500">#696F8C</color>
+    <color name="gray_400">#383D4C</color>
+    <color name="gray_300">#2B2F3B</color>
+    <color name="gray_200">#21232C</color>
+    <color name="gray_100">#111317</color>
+    <color name="gray_40">#111317</color>
+    <color name="gray_50">#040406</color>
+</resources>
