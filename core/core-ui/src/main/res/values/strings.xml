@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Лапка</string>
+    
+    <!-- Onboarding -->
+    <string name="onboarding_title">Помогите найти\nим дом 🏠</string>
+    <string name="onboarding_desc">Находите, спасайте и берите под опеку бездомных животных вместе с нами</string>
+    <string name="action_start_helping">Начать помогать 🐾</string>
+    <string name="already_helping">Уже помогаю? </string>
+    <string name="action_login">Войти</string>
+
+    <!-- Feed -->
+    <string name="feed_greeting">Добрый день 👋</string>
+    <string name="feed_title">Найдём им дом</string>
+    <string name="search_placeholder">Поиск животных...</string>
+    <string name="category_all">Все</string>
+    <string name="category_cats">🐱 Кошки</string>
+    <string name="category_dogs">🐶 Собаки</string>
+    <string name="category_urgent">🚨 Срочно</string>
+    <string name="urgent_help_title">Срочная помощь</string>
+    <string name="urgent_help_desc">2 животных нуждаются в немедленной помощи</string>
+    <string name="status_seeking_home">Ищет дом</string>
+    <string name="action_help">Помочь</string>
+    <string name="action_take_home">Взять домой</string>
+    
+    <!-- Navigation -->
+    <string name="nav_main">Главная</string>
+    <string name="nav_map">Карта</string>
+    <string name="nav_favorites">Избранное</string>
+    <string name="nav_profile">Профиль</string>
+    <string name="nav_report">Сообщить</string>
+
+    <!-- Detail -->
+    <string name="detail_history">История 📖</string>
+    <string name="detail_health">Здоровье</string>
+    <string name="detail_shelter_contact">Связаться</string>
+    <string name="detail_age_label">Возраст</string>
+    <string name="detail_type_label">Тип</string>
+    <string name="detail_status_label">Статус</string>
+
+    <!-- Report -->
+    <string name="report_title">Сообщить о животном</string>
+    <string name="report_subtitle">Помогите нуждающемуся питомцу</string>
+    <string name="report_photo_label">Фото животного</string>
+    <string name="report_upload_hint">Нажмите для загрузки</string>
+    <string name="report_upload_format">JPG, PNG до 10 МБ</string>
+    <string name="report_location_label">Местоположение</string>
+    <string name="report_location_hint">Определить автоматически...</string>
+    <string name="report_status_label">Состояние животного</string>
+    <string name="report_status_healthy">Здоров</string>
+    <string name="report_status_need_help">Нужна помощь</string>
+</resources>

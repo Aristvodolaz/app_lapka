@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="padding_small">8dp</dimen>
+    <dimen name="padding_medium">16dp</dimen>
+    <dimen name="padding_large">24dp</dimen>
+    <dimen name="padding_extra_large">32dp</dimen>
+    <dimen name="padding_huge">40dp</dimen>
+    <dimen name="huge_padding">40dp</dimen>
+    
+    <dimen name="radius_small">8dp</dimen>
+    <dimen name="radius_medium">12dp</dimen>
+    <dimen name="radius_large">16dp</dimen>
+    <dimen name="radius_extra_large">20dp</dimen>
+    <dimen name="radius_card">24dp</dimen>
+    <dimen name="radius_card_big">32dp</dimen>
+    
+    <dimen name="icon_size_small">24dp</dimen>
+    <dimen name="icon_size_medium">48dp</dimen>
+    <dimen name="icon_size_large">56dp</dimen>
+    <dimen name="fab_size">64dp</dimen>
+
+    <item name="text_size_caption" format="dimension" type="dimen">10sp</item>
+    <item name="text_size_small" format="dimension" type="dimen">12sp</item>
+    <item name="text_size_body" format="dimension" type="dimen">14sp</item>
+    <item name="text_size_regular" format="dimension" type="dimen">16sp</item>
+    <item name="text_size_button" format="dimension" type="dimen">18sp</item>
+    <item name="text_size_header" format="dimension" type="dimen">24sp</item>
+    <item name="text_size_headline" format="dimension" type="dimen">28sp</item>
+    <item name="text_size_title" format="dimension" type="dimen">32sp</item>
+</resources>

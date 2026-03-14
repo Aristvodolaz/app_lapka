@@ -1,0 +1,16 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\work\lapka\feature\feature-animal\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest5876025246635560486.xml:2:13-83
+INJECTED from D:\work\lapka\feature\feature-animal\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest5876025246635560486.xml:2:13-83
+	package
+		INJECTED from D:\work\lapka\feature\feature-animal\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest5876025246635560486.xml
+	xmlns:android
+		ADDED from D:\work\lapka\feature\feature-animal\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest5876025246635560486.xml:2:23-81
+uses-sdk
+INJECTED from D:\work\lapka\feature\feature-animal\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest5876025246635560486.xml reason: use-sdk injection requested
+INJECTED from D:\work\lapka\feature\feature-animal\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest5876025246635560486.xml
+INJECTED from D:\work\lapka\feature\feature-animal\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest5876025246635560486.xml
+	android:targetSdkVersion
+		INJECTED from D:\work\lapka\feature\feature-animal\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest5876025246635560486.xml
+	android:minSdkVersion
+		INJECTED from D:\work\lapka\feature\feature-animal\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest5876025246635560486.xml

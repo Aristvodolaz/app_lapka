@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.lapka.feature.feed.test.feature-feed-mergeDebugAndroidTestResources-54:/values-watch-v20/values-watch-v20.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\G15\\.gradle\\caches\\8.9\\transforms\\7624f48b9d0286fd38777e7c961516df\\transformed\\appcompat-1.6.1\\res\\values-watch-v20\\values-watch-v20.xml",
+                    "from": {
+                        "startLines": "2,5,8",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,214,385",
+                        "endLines": "4,7,10",
+                        "endColumns": "12,12,12",
+                        "endOffsets": "209,380,553"
+                    }
+                }
+            ]
+        }
+    ]
+}

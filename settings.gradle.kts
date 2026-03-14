@@ -11,17 +11,29 @@ pluginManagement {
         gradlePluginPortal()
     }
 }
+
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
         google()
         mavenCentral()
-        maven { url = uri("https://jitpack.io") }
     }
 }
 
+rootProject.name = "Lapka"
 
-rootProject.name = "lapka"
 include(":app")
 include(":base")
-include(":core")
+
+// Core modules
+include(":core:core-model")
+include(":core:core-network")
+include(":core:core-database")
+include(":core:core-ui")
+include(":core:core-navigation")
+
+// Feature modules
+include(":feature:feature-login")
+include(":feature:feature-feed")
+include(":feature:feature-animal")
+include(":feature:feature-profile")

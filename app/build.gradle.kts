@@ -1,110 +1,74 @@
 plugins {
-    alias(libs.plugins.android.application)
-    alias(libs.plugins.kotlin.android)
-    id("com.google.dagger.hilt.android")
-    kotlin("kapt")
-    alias(libs.plugins.google.services)
+    alias(libs.plugins.androidApplication)
+    alias(libs.plugins.kotlinAndroid)
+    alias(libs.plugins.hilt)
+    id("kotlin-kapt")
+    alias(libs.plugins.composeCompiler)
 }
 
 android {
-    namespace = "com.app.lapka"
-    compileSdk = 35
-
-    lint {
-        abortOnError = false
-        disable += "NullSafeMutableLiveData"
-    }
+    namespace = "com.lapka.app"
+    compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.app.lapka"
-        minSdk = 24
-        targetSdk = 35
+        applicationId = "com.lapka.app"
+        minSdk = 26
+        targetSdk = 34
         versionCode = 1
         versionName = "1.0"
-
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
-    applicationVariants.all {
-        this.outputs
-            .map { it as com.android.build.gradle.internal.api.ApkVariantOutputImpl }
-            .forEach { output ->
-                val apkName =
-                    "${this.buildType.name}_${this.versionName}_${getGitBranchName()}.apk"
-                output.outputFileName = apkName
-            }
-    }
-
     buildTypes {
-        getByName("release") {
+        release {
             isMinifyEnabled = true
             isShrinkResources = true
-
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
-
-            proguardFiles(
-                getDefaultProguardFile("proguard-android-optimize.txt"),
-                "proguard-rules.pro",
-                file("obfuscation-rules.pro")
-            )
         }
-    }
-    buildFeatures {
-        buildConfig = true
     }
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
-        isCoreLibraryDesugaringEnabled = true
     }
+
     kotlinOptions {
         jvmTarget = "17"
     }
+
     buildFeatures {
-        viewBinding = true
         compose = true
     }
 }
 
-fun getGitBranchName(): String {
-
-    val result = try {
-        val process = ProcessBuilder("git", "branch", "--show-current")
-            .directory(project.rootDir)
-            .start()
-
-        val branchName = process.inputStream.bufferedReader().use { it.readLine() }.replace("/", "-")
-        process.waitFor()
-
-        if (process.exitValue() == 0) branchName else ""
-    } catch (e: Exception) {
-        ""
-    }
-    return result
-}
-
 dependencies {
+    implementation(project(":base"))
+    implementation(project(":core:core-network"))
+    implementation(project(":core:core-database"))
+    implementation(project(":core:core-ui"))
+    implementation(project(":core:core-navigation"))
+    
+    implementation(project(":feature:feature-login"))
+    implementation(project(":feature:feature-feed"))
+    implementation(project(":feature:feature-animal"))
+    implementation(project(":feature:feature-profile"))
 
     implementation(libs.androidx.core.ktx)
-    implementation(libs.androidx.appcompat)
-    implementation(libs.material)
-    implementation(libs.androidx.activity)
-    implementation(libs.androidx.constraintlayout)
-    implementation(libs.androidx.junit.ktx)
-    implementation(libs.core.ktx)
-    testImplementation(libs.junit)
-    androidTestImplementation (libs.androidx.runner)
-    coreLibraryDesugaring(libs.desugar.jdk.libs)
-    implementation(project(":base"))
-    implementation(project(":core"))
-    implementation (libs.hilt.android)
-    kapt(libs.hilt.android.compiler)
-    kapt(libs.androidx.room.compiler)
-    implementation(platform(libs.firebase.bom))
-    implementation(libs.firebase.crashlytics)
-    implementation(libs.firebase.analytics)
+    implementation(libs.androidx.activity.compose)
+    implementation(platform(libs.androidx.compose.bom))
+    implementation(libs.androidx.ui)
+    implementation(libs.androidx.material3)
+    
+    implementation(libs.hilt.android)
+    kapt(libs.hilt.compiler)
+    implementation(libs.androidx.navigation.compose)
+    implementation(libs.google.material)
+
+    implementation("com.squareup.retrofit2:retrofit:2.9.0")
+    implementation("com.squareup.retrofit2:converter-gson:2.9.0")
+    implementation("com.squareup.okhttp3:logging-interceptor:4.12.0")
+    implementation("com.squareup.okhttp3:okhttp:4.12.0")
 }
