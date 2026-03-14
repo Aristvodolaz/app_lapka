@@ -1,5 +1,38 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <color name="animal_detail_btn_help_bg">#E8F5E9</color>
+    <color name="animal_detail_btn_help_text">#2E7D32</color>
+    <color name="animal_detail_btn_take_home">#E64A19</color>
+    <color name="animal_detail_btn_volunteer_bg">#F5F5F5</color>
+    <color name="animal_detail_btn_volunteer_text">#AD1457</color>
+    <color name="animal_detail_health_chip_bg">#E8F5E9</color>
+    <color name="animal_detail_health_chip_border">#A5D6A7</color>
+    <color name="animal_detail_health_chip_text">#2E7D32</color>
+    <color name="animal_detail_hero_bg">#FFF8E7</color>
+    <color name="animal_detail_section_divider">#F0EDE8</color>
+    <color name="animal_detail_tag_need_help_bg">#FFE4D6</color>
+    <color name="animal_detail_tag_urgent_bg">#E53935</color>
+    <color name="black">#000000</color>
+    <color name="text_primary_dark">#1A1C1E</color>
+    <color name="white">#FFFFFF</color>
+    <dimen name="animal_detail_btn_primary_height">56dp</dimen>
+    <dimen name="animal_detail_btn_radius_primary">16dp</dimen>
+    <dimen name="animal_detail_btn_radius_secondary">14dp</dimen>
+    <dimen name="animal_detail_btn_secondary_height">52dp</dimen>
+    <dimen name="animal_detail_card_elevation">2dp</dimen>
+    <dimen name="animal_detail_card_inner_padding">14dp</dimen>
+    <dimen name="animal_detail_card_overlap">24dp</dimen>
+    <dimen name="animal_detail_card_shadow">12dp</dimen>
+    <dimen name="animal_detail_card_top_radius">24dp</dimen>
+    <dimen name="animal_detail_content_horizontal">24dp</dimen>
+    <dimen name="animal_detail_hero_height">380dp</dimen>
+    <dimen name="animal_detail_icon_button_shadow">4dp</dimen>
+    <dimen name="animal_detail_icon_button_size">48dp</dimen>
+    <dimen name="animal_detail_info_cards_row_height">96dp</dimen>
+    <dimen name="animal_detail_info_cards_spacing">20dp</dimen>
+    <dimen name="animal_detail_tag_dot_size">8dp</dimen>
+    <dimen name="animal_detail_tag_radius_pill">20dp</dimen>
+    <dimen name="animal_detail_tag_radius_rect">8dp</dimen>
     <dimen name="fab_size">64dp</dimen>
     <dimen name="huge_padding">40dp</dimen>
     <dimen name="icon_size_large">56dp</dimen>
@@ -24,9 +57,11 @@
     <item format="dimension" name="text_size_regular" type="dimen">16sp</item>
     <item format="dimension" name="text_size_small" type="dimen">12sp</item>
     <item format="dimension" name="text_size_title" type="dimen">32sp</item>
+    <string name="action_continue">Продолжить →</string>
     <string name="action_help">Помочь</string>
     <string name="action_login">Войти</string>
-    <string name="action_start_helping">Начать помогать 🐾</string>
+    <string name="action_login_account">Войти в аккаунт</string>
+    <string name="action_start_helping">Начать помогать</string>
     <string name="action_take_home">Взять домой</string>
     <string name="already_helping">Уже помогаю? </string>
     <string name="app_name">Лапка</string>
@@ -47,8 +82,12 @@
     <string name="nav_map">Карта</string>
     <string name="nav_profile">Профиль</string>
     <string name="nav_report">Сообщить</string>
-    <string name="onboarding_desc">Находите, спасайте и берите под опеку бездомных животных вместе с нами</string>
-    <string name="onboarding_title">Помогите найти\nим дом 🏠</string>
+    <string name="onboarding_1_desc">Помогайте бездомным животным найти тёплый дом рядом с вами</string>
+    <string name="onboarding_1_title">Добро пожаловать в Лапку</string>
+    <string name="onboarding_2_desc">Сотни животных из приютов и с улиц ждут своего человека</string>
+    <string name="onboarding_2_title">Найдите питомца для дома</string>
+    <string name="onboarding_3_desc">Волонтёры, приюты и неравнодушные люди — всё в одном приложении</string>
+    <string name="onboarding_3_title">Вместе мы можем больше</string>
     <string name="report_location_hint">Определить автоматически...</string>
     <string name="report_location_label">Местоположение</string>
     <string name="report_photo_label">Фото животного</string>
@@ -60,7 +99,12 @@
     <string name="report_upload_format">JPG, PNG до 10 МБ</string>
     <string name="report_upload_hint">Нажмите для загрузки</string>
     <string name="search_placeholder">Поиск животных...</string>
+    <string name="status_need_help">Нужна помощь</string>
     <string name="status_seeking_home">Ищет дом</string>
-    <string name="urgent_help_desc">2 животных нуждаются в немедленной помощи</string>
-    <string name="urgent_help_title">Срочная помощь</string>
+    <string name="tag_large">Крупный</string>
+    <string name="tag_sterilized">Стерилизован</string>
+    <string name="tag_urgent">СРОЧНО</string>
+    <string name="tag_vaccinated">Вакцинирован</string>
+    <string name="urgent_help_desc">Нажмите чтобы посмотреть</string>
+    <string name="urgent_help_title">2 животных нуждаются в срочной помощи</string>
 </resources>

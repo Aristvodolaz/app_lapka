@@ -1,4 +1,4 @@
-package com.lapka.feature.feed.presentation
+package com.lapka.feature.feed.presentation.view
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -234,13 +234,13 @@ fun AnimalCard(
                         )
                     }
                     Surface(
-                        modifier = Modifier.size(52.dp),
+                        modifier = Modifier.size(48.dp),
                         shape = RoundedCornerShape(14.dp),
                         color = Color.White,
-                        shadowElevation = 4.dp
+                        shadowElevation = 1.dp
                     ) {
                         IconButton(onClick = {}, modifier = Modifier.fillMaxSize()) {
-                            Text("↗", fontSize = 20.sp, color = Color(0xFF616161))
+                            Text("↗", fontSize = 32.sp, color = Color(0xFF616161))
                         }
                     }
                 }

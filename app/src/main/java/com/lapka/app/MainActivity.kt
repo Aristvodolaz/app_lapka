@@ -27,8 +27,6 @@ class MainActivity : ComponentActivity() {
         } catch (e: Throwable) {
             val sw = StringWriter()
             e.printStackTrace(PrintWriter(sw))
-            Log.e("LapkaNPE", "MainActivity.onCreate crash: ${e.javaClass.simpleName} - ${e.message}", e)
-            Log.e("LapkaNPE", "Full stack:\n${sw}")
             throw e
         }
     }

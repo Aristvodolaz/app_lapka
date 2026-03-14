@@ -3,9 +3,15 @@
     <string name="app_name">Лапка</string>
     
     <!-- Onboarding -->
-    <string name="onboarding_title">Помогите найти\nим дом 🏠</string>
-    <string name="onboarding_desc">Находите, спасайте и берите под опеку бездомных животных вместе с нами</string>
-    <string name="action_start_helping">Начать помогать 🐾</string>
+    <string name="onboarding_1_title">Добро пожаловать в Лапку</string>
+    <string name="onboarding_1_desc">Помогайте бездомным животным найти тёплый дом рядом с вами</string>
+    <string name="onboarding_2_title">Найдите питомца для дома</string>
+    <string name="onboarding_2_desc">Сотни животных из приютов и с улиц ждут своего человека</string>
+    <string name="onboarding_3_title">Вместе мы можем больше</string>
+    <string name="onboarding_3_desc">Волонтёры, приюты и неравнодушные люди — всё в одном приложении</string>
+    <string name="action_continue">Продолжить →</string>
+    <string name="action_start_helping">Начать помогать</string>
+    <string name="action_login_account">Войти в аккаунт</string>
     <string name="already_helping">Уже помогаю? </string>
     <string name="action_login">Войти</string>
 
@@ -17,9 +23,14 @@
     <string name="category_cats">🐱 Кошки</string>
     <string name="category_dogs">🐶 Собаки</string>
     <string name="category_urgent">🚨 Срочно</string>
-    <string name="urgent_help_title">Срочная помощь</string>
-    <string name="urgent_help_desc">2 животных нуждаются в немедленной помощи</string>
+    <string name="urgent_help_title">2 животных нуждаются в срочной помощи</string>
+    <string name="urgent_help_desc">Нажмите чтобы посмотреть</string>
+    <string name="tag_vaccinated">Вакцинирован</string>
+    <string name="tag_sterilized">Стерилизован</string>
     <string name="status_seeking_home">Ищет дом</string>
+    <string name="status_need_help">Нужна помощь</string>
+    <string name="tag_urgent">СРОЧНО</string>
+    <string name="tag_large">Крупный</string>
     <string name="action_help">Помочь</string>
     <string name="action_take_home">Взять домой</string>
     

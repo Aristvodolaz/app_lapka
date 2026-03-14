@@ -1,15 +1,103 @@
-*.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+release/
+
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Local configuration
+local.properties
+*.local.properties
+
+# Proguard
+proguard/
+
+# Logs and temp
+*.log
+*.tmp
+*.temp
+*.swp
+*~
+
+# OS
 .DS_Store
-/build
-/captures
+Thumbs.db
+
+# IDE - IntelliJ / Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+.idea/caches
+.idea/libraries
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/runConfigurations/
+
+# Android Studio Navigation editor
+.navigation/
+
+# Captures
+captures/
+screenshots/
+
+# External native build
 .externalNativeBuild
 .cxx
-local.properties
+
+# Keystore and signing (do not commit secrets)
+*.jks
+*.keystore
+keystore.properties
+google-services.json
+secrets.properties
+
+# Kotlin
+*.kotlin_module
+
+# Kapt
+**/generated/
+**/kapt/
+
+# Android Profiling
+*.hprof
+
+# NDK
+obj/
+jni/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# Play services (if added)
+.playground/
+
+# Crashlytics
+crashlytics-build.properties
+crashlytics.jar
+
+# Misc
+*.orig
+*.rej
+.cache/

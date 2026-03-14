@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Animal detail / hero -->
+    <color name="animal_detail_hero_bg">#FFF8E7</color>
+    <color name="animal_detail_tag_need_help_bg">#FFE4D6</color>
+    <color name="animal_detail_tag_urgent_bg">#E53935</color>
+    <color name="animal_detail_btn_take_home">#E64A19</color>
+    <color name="animal_detail_btn_help_bg">#E8F5E9</color>
+    <color name="animal_detail_btn_help_text">#2E7D32</color>
+    <color name="animal_detail_btn_volunteer_bg">#F5F5F5</color>
+    <color name="animal_detail_btn_volunteer_text">#AD1457</color>
+    <!-- Health / Shelter sections -->
+    <color name="animal_detail_health_chip_bg">#E8F5E9</color>
+    <color name="animal_detail_health_chip_border">#A5D6A7</color>
+    <color name="animal_detail_health_chip_text">#2E7D32</color>
+    <color name="animal_detail_section_divider">#F0EDE8</color>
+    <!-- Common -->
+    <color name="text_primary_dark">#1A1C1E</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

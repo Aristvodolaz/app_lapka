@@ -1,4 +1,4 @@
-package com.lapka.feature.feed.presentation
+package com.lapka.feature.feed.presentation.view
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable

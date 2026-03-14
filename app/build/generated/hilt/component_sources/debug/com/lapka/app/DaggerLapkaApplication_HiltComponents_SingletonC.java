@@ -572,7 +572,7 @@ public final class DaggerLapkaApplication_HiltComponents_SingletonC {
     }
 
     @Override
-    public void injectLapkaApplication(LapkaApplication arg0) {
+    public void injectLapkaApplication(LapkaApplication lapkaApplication) {
     }
 
     @Override

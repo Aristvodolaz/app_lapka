@@ -27,4 +27,24 @@
     <item name="text_size_header" format="dimension" type="dimen">24sp</item>
     <item name="text_size_headline" format="dimension" type="dimen">28sp</item>
     <item name="text_size_title" format="dimension" type="dimen">32sp</item>
+
+    <!-- Animal detail screen -->
+    <dimen name="animal_detail_hero_height">380dp</dimen>
+    <dimen name="animal_detail_card_overlap">24dp</dimen>
+    <dimen name="animal_detail_card_top_radius">24dp</dimen>
+    <dimen name="animal_detail_card_shadow">12dp</dimen>
+    <dimen name="animal_detail_content_horizontal">24dp</dimen>
+    <dimen name="animal_detail_tag_dot_size">8dp</dimen>
+    <dimen name="animal_detail_tag_radius_pill">20dp</dimen>
+    <dimen name="animal_detail_tag_radius_rect">8dp</dimen>
+    <dimen name="animal_detail_icon_button_size">48dp</dimen>
+    <dimen name="animal_detail_icon_button_shadow">4dp</dimen>
+    <dimen name="animal_detail_btn_primary_height">56dp</dimen>
+    <dimen name="animal_detail_btn_secondary_height">52dp</dimen>
+    <dimen name="animal_detail_btn_radius_primary">16dp</dimen>
+    <dimen name="animal_detail_btn_radius_secondary">14dp</dimen>
+    <dimen name="animal_detail_card_inner_padding">14dp</dimen>
+    <dimen name="animal_detail_card_elevation">2dp</dimen>
+    <dimen name="animal_detail_info_cards_row_height">96dp</dimen>
+    <dimen name="animal_detail_info_cards_spacing">20dp</dimen>
 </resources>

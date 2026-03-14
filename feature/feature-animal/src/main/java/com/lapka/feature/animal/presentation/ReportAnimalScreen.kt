@@ -26,8 +26,7 @@ fun ReportAnimalScreen() {
         Text("Помогите нуждающемуся питомцу", color = Color.Gray)
         
         Spacer(modifier = Modifier.height(24.dp))
-        
-        // Progress bar mockup
+
         Row(modifier = Modifier.fillMaxWidth().height(4.dp)) {
             Box(modifier = Modifier.weight(1f).fillMaxHeight().background(Color(0xFFFF8A65)))
             Spacer(modifier = Modifier.width(4.dp))
@@ -38,7 +37,6 @@ fun ReportAnimalScreen() {
 
         Spacer(modifier = Modifier.height(32.dp))
 
-        // Upload Box
         Card(
             modifier = Modifier.fillMaxWidth(),
             shape = RoundedCornerShape(24.dp),
@@ -72,7 +70,6 @@ fun ReportAnimalScreen() {
 
         Spacer(modifier = Modifier.height(24.dp))
 
-        // Location Box
         Card(
             modifier = Modifier.fillMaxWidth(),
             shape = RoundedCornerShape(24.dp),
@@ -107,7 +104,6 @@ fun ReportAnimalScreen() {
 
         Spacer(modifier = Modifier.height(24.dp))
 
-        // Status Box
         Card(
             modifier = Modifier.fillMaxWidth(),
             shape = RoundedCornerShape(24.dp),
